@@ -16,5 +16,5 @@
 ### GitHub Streak
 [![GitHub Streak](https://streak-stats.demolab.com/?user=shashidharganeshg&theme=dark)](https://git.io/streak-stats)
 
-### Interview Readiness
-[![Interview Readiness](https://raw.githubusercontent.com/shashidharganeshg/interview-prep/main/progress-card.svg)](https://github.com/shashidharganeshg/interview-prep)
+### AI Engineer Growth
+[![AI Engineer Growth](https://raw.githubusercontent.com/shashidharganeshg/ai-engineer-growth/main/progress-card.svg)](https://github.com/shashidharganeshg/ai-engineer-growth)
