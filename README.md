@@ -9,4 +9,4 @@
 - **DSA:** NeetCode 150 on LeetCode (Python)
 
 ### Live Coding Progress
-[![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&extension=heatmap)](https://leetcode.com/u/Aa1iP7L4mV/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Aa1iP7L4mV?theme=dark&extension=heatmap)](https://leetcode.com/u/Aa1iP7L4mV/)
