@@ -1,6 +1,8 @@
-## Hi, I'm Shashidhar 👋
+## Hi, I'm Shashidhar Ganesh G 👋
 
 **Forward Deployed Engineer & AI Engineer in progress** — building end-to-end Python systems, AI applications, and sharpening DSA + System Design.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shashidhar-ganesh-g/)
 
 ### Focus Areas
 - **Python & Backend:** APIs, data pipelines, automation, testing
@@ -10,3 +12,9 @@
 
 ### Live Coding Progress
 [![LeetCode Stats](https://leetcard.jacoblin.cool/shashidharganeshg?theme=dark&extension=heatmap)](https://leetcode.com/u/shashidharganeshg/)
+
+### GitHub Streak
+[![GitHub Streak](https://streak-stats.demolab.com/?user=shashidharganeshg&theme=dark)](https://git.io/streak-stats)
+
+### Interview Readiness
+[![Interview Readiness](https://raw.githubusercontent.com/shashidharganeshg/interview-prep/main/progress-card.svg)](https://github.com/shashidharganeshg/interview-prep)
